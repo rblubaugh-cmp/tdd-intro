@@ -13,6 +13,7 @@ import {
   shouldAnswerPhone,
 } from "./index.js";
 
+//sumDouble function--------------------------------------------------------------------------
 describe("sumDouble", function () {
   it("adds two different positive numbers", function () {
     expect(sumDouble(1, 2)).toBe(3);
@@ -39,6 +40,7 @@ describe("sumDouble", function () {
   });
 });
 
+//makes10 function--------------------------------------------------------------------------
 describe("makes10", function () {
   it("is true when first number is 10", function () {
     expect(makes10(10, 0)).toBe(true);
@@ -64,6 +66,7 @@ describe("makes10", function () {
   });
 });
 
+//near100 function--------------------------------------------------------------------------
 describe("near100", function () {
   it("is true well inside distance", function () {
     expect(near100(95, 10)).toBe(true);
@@ -92,6 +95,7 @@ describe("near100", function () {
   });
 });
 
+//isMultiple35 --------------------------------------------------------------------------
 describe("isMultiple35", function () {
   it("is true for a multiple of 3 only", function () {
     expect(isMultiple35(3)).toBe(true);
@@ -124,6 +128,7 @@ describe("isMultiple35", function () {
   });
 });
 
+//shareLastDigit --------------------------------------------------------------------------
 describe("shareLastDigit", function () {
   it("is true when both are one-digit and equal", function () {
     expect(shareLastDigit(7, 7)).toBe(true);
@@ -145,6 +150,7 @@ describe("shareLastDigit", function () {
   });
 });
 
+//isColdAndHot --------------------------------------------------------------------------
 describe("isColdAndHot", function () {
   it("is true when first is cold and second is hot", function () {
     expect(isColdAndHot(-5, 120)).toBe(true);
@@ -175,6 +181,7 @@ describe("isColdAndHot", function () {
   });
 });
 
+//makeABBA --------------------------------------------------------------------------
 describe("makeABBA", function () {
   it("builds ABBA from two normal words", function () {
     expect(makeABBA("Hi", "Bye")).toBe("HiByeByeHi");
@@ -203,6 +210,7 @@ describe("makeABBA", function () {
   });
 });
 
+//makeSLS --------------------------------------------------------------------------
 describe("makeSLS", function () {
   it("puts shorter first string outside when first is shorter", function () {
     expect(makeSLS("Hi", "Hello")).toBe("HiHelloHi");
@@ -228,6 +236,7 @@ describe("makeSLS", function () {
   });
 });
 
+//canEnterClub --------------------------------------------------------------------------
 describe("canEnterClub", function () {
   it("returns 2 when you are very stylish", function () {
     expect(canEnterClub(9, 5)).toBe(2);
@@ -260,6 +269,7 @@ describe("canEnterClub", function () {
   });
 });
 
+//shouldAnswerPhone --------------------------------------------------------------------------
 describe("shouldAnswerPhone", function () {
   it("answers when not morning and not asleep, any caller", function () {
     expect(shouldAnswerPhone(false, false, false)).toBe(true);
